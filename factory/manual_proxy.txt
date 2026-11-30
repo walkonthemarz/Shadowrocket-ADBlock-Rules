@@ -20,6 +20,9 @@ blogspot.com
 google.cn
 googleapis.cn
 gstatic.cn
+gstatic-cn.com
+googlecnapps.cn
+g.cn
 google.com.cn
 google.dev
 blog.google
