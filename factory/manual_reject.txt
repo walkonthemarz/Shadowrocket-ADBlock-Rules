@@ -83,6 +83,7 @@ google-analytics.com
 
 #广告联盟（可能有多余项）
 doubleclick.net
+2mdn.net
 zhihu-analytics.zhihu.com
 log.cmbchina.com
 api.segment.io

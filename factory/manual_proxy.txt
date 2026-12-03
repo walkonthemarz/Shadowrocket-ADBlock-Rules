@@ -34,6 +34,16 @@ withgoogle.com
 googlesource.com
 googleblog.com
 googlecode.com
+firebase.com
+firebaseio.com
+firebaseapp.com
+youtube-nocookie.com
+yt.be
+g.co
+goo.gl
+urchin.com
+google
+goog
 
 # TED
 tedcdn.com
