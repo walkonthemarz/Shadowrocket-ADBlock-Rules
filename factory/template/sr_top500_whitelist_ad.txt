@@ -16,6 +16,8 @@ DOMAIN-SUFFIX,app-measurement.com,Proxy
 
 {{manual_direct}}
 {{manual_proxy}}
+DOMAIN-SUFFIX,google,Proxy
+DOMAIN-SUFFIX,goog,Proxy
 
 {{top500_direct}}
 

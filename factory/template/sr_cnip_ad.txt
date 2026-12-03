@@ -7,6 +7,8 @@
 DOMAIN-SUFFIX,ampproject.org,PROXY # Google AMP issue#237
 
 {{manual_proxy}}
+DOMAIN-SUFFIX,google,Proxy
+DOMAIN-SUFFIX,goog,Proxy
 
 {{manual_reject}}
 

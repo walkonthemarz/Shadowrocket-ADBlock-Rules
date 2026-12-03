@@ -12,6 +12,8 @@
 
 {{manual_reject}}
 {{manual_proxy}}
+DOMAIN-SUFFIX,google,Proxy
+DOMAIN-SUFFIX,goog,Proxy
 {{manual_direct}}
 
 {{ad}}

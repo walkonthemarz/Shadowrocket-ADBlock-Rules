@@ -42,8 +42,6 @@ yt.be
 g.co
 goo.gl
 urchin.com
-google
-goog
 
 # TED
 tedcdn.com
