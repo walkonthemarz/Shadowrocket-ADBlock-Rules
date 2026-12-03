@@ -4,6 +4,10 @@
 #
 
 
+DOMAIN-SUFFIX,app-analytics-services.com,Proxy
+DOMAIN-SUFFIX,app-analytics-services-att.com,Proxy
+DOMAIN-SUFFIX,app-measurement.com,Proxy
+
 {{manual_reject}}
 
 {{ad}}
